@@ -1,82 +1,25 @@
-### 👨‍💻 About Me
-
-- 🔭 Currently focused on **Data Engineering** and **Artificial Intelligence**
-- 🌱 Currently learning **RAG**, **Text-to-SQL**, **Time Series** and **Anomaly Detection**
-- 💻 Working with **Python**, **SQL**, **PostgreSQL**, **ETL** and **Data Warehouse**
-- 🚀 Background in **Java**, **Spring Boot**, **REST APIs** and **Microservices**
-- 📚 Interested in **LLMs**, **Generative AI**, **Computer Vision** and **GeoAI**
-- ⚡ Passionate about solving business problems through data and AI solutions
+<h6 data-importer="text" align="center">Hi 👋 I'm Giovanni Iadelise<br>Data & AI Engineer</h6>
 
 ###
 
-### 🛠️ Technical Skills
-
-#### Data Engineering
-- Python
-- SQL
-- PostgreSQL
-- ETL Pipelines
-- Data Warehouse
-- Data Modeling
-
-#### Data Analytics
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-
-#### AI & Machine Learning
-- Machine Learning
-- Large Language Models (LLMs)
-- Retrieval Augmented Generation (RAG)
-- Text-to-SQL
-- Time Series
-- Anomaly Detection
-
-#### Backend Development
-- Java
-- Spring Boot
-- REST APIs
-- Microservices
-
-#### Tools
-- Git
-- Docker
-- Maven
-- Linux
+<h5 data-importer="text" align="left">🎯 Data & AI Engineer passionate about Data Engineering and AI-driven solutions<br><br>💻 Working with Python, SQL, PostgreSQL, ETL and Data Warehouse solutions<br><br>🌱 Currently exploring RAG, Text-to-SQL, Time Series and Anomaly Detection<br><br>🚀 Background in Java, Spring Boot, REST APIs and Microservices<br><br>📚 Passionate about transforming data into business value through AI and enterprise solutions</h5>
 
 ###
 
-### 🚀 Featured Projects
-
-- ⚽ Football Data Warehouse
-- 📈 Customer Churn Prediction System
-- 🐾 PetFlow
-- 🎓 Training Hub
-
-###
-
-### 🎓 Data & AI Engineering Academy
-
-Focused on:
-
-- Python
-- SQL
-- PostgreSQL
-- ETL
-- Data Warehouse
-- Machine Learning
-- LLM
-- RAG
-- Text-to-SQL
-- Time Series
-- Anomaly Detection
-- Computer Vision Fundamentals
-- GIS & GeoAI Fundamentals
+<div data-importer="techs" align="center">
+  <img src="https://skillicons.dev/icons?i=py" height="60" alt="python logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="60" alt="postgresql logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="60" alt="pandas logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="60" alt="numpy logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="60" alt="java logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="60" alt="spring logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="60" alt="git logo"  />
+</div>
 
 ###
-
-### 📫 Contact
-
-- 💼 LinkedIn: www.linkedin.com/in/giovanni-iadelise
-- 📧 Email: iadelisegiovanni2000@gmail.com
