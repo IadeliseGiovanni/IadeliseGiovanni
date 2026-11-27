@@ -14,13 +14,13 @@
 
 ###
 
-<h2 data-importer="text" align="left">I code with</h2>
-
-###
-
 <br clear="both">
 
 <h3 data-importer="text" align="left">🚀 Current Projects<br><br>HR Data & AI Platform<br><br>Building an end-to-end Data & AI solution featuring:<br><br>• Excel → PostgreSQL ETL<br>• Data Warehouse Design<br>• Text-to-SQL<br>• RAG Chatbot<br>• Computer Vision<br>• Time Series Forecasting<br>• Anomaly Detection<br>• GeoAI / GIS Analysis<br>• Point Cloud Processing</h3>
+
+###
+
+<h2 data-importer="text" align="left">I code with</h2>
 
 ###
 
