@@ -1,173 +1,31 @@
-<h1 align="center">Hi 👋 I'm Giovanni Iadelise</h1>
+<h1 data-importer="text" align="center">Hi 👋 I'm Giovanni Iadelise<br>Data & AI Engineer | Python | SQL | PostgreSQL | ETL | Data Warehouse</h1>
 
-<p align="center">
-  <strong>Data & AI Engineer | Python, SQL, PostgreSQL, ETL, Data Warehouse & AI Solutions</strong>
-</p>
+###
 
-<p align="center">
-    <a href="https://www.linkedin.com/in/giovanni-iadelise/">
-        LinkedIn
-    </a>
-    •
-    <a href="mailto:iadelisegiovanni2000@gmail.com">
-        Email
-    </a>
-</p>
+<div data-importer="techs" align="center">
+  <img src="https://skillicons.dev/icons?i=py" height="60" alt="python logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="60" alt="postgresql logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="60" alt="pandas logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="60" alt="numpy logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="60" alt="java logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="60" alt="spring logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="60" alt="git logo"  />
+</div>
 
----
+###
 
-## 👨‍💻 About Me
+<div data-importer="socials" align="center">
+  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
+  <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo"  />
+  <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="discord logo"  />
+  <img src="https://img.shields.io/static/v1?message=Twitch&logo=twitch&label=&color=9146FF&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitch logo"  />
+  <img src="https://img.shields.io/static/v1?message=dev.to&logo=dev.to&label=&color=0A0A0A&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="devto logo"  />
+</div>
 
-I am a Data & AI Engineer with a background in Software Engineering and Backend Development.
-
-My focus is on:
-
-- Python
-- SQL
-- PostgreSQL
-- ETL Pipelines
-- Data Warehousing
-- Data Analytics
-
-I am currently deepening my knowledge in:
-
-- Large Language Models (LLMs)
-- Retrieval Augmented Generation (RAG)
-- Text-to-SQL
-- Time Series Analysis
-- Anomaly Detection
-- Generative AI
-
-My goal is to bridge Data Engineering and Artificial Intelligence to build intelligent, data-driven enterprise solutions.
-
----
-
-## 🚀 Featured Projects
-
-### 🏆 Football Data Warehouse
-
-Design and implementation of a Data Warehouse for football analytics using dimensional modeling and SQL analytics.
-
-**Technologies**
-
-- PostgreSQL
-- SQL
-- ETL
-- Star Schema
-- OLAP
-
----
-
-### 📈 Customer Churn Prediction System
-
-Machine Learning project focused on customer churn prediction and data analysis.
-
-**Technologies**
-
-- Python
-- Pandas
-- NumPy
-- Scikit-Learn
-
----
-
-### 🐾 PetFlow
-
-Enterprise Backend application built with Java and Spring Boot.
-
-**Technologies**
-
-- Java 21
-- Spring Boot
-- PostgreSQL
-- REST API
-
----
-
-### 🎓 Training Hub
-
-Full Stack platform for training management.
-
-**Technologies**
-
-- Java
-- Spring Boot
-- Angular
-- PostgreSQL
-
----
-
-## 🛠️ Technical Skills
-
-### Data Engineering
-
-- Python
-- SQL
-- PostgreSQL
-- ETL
-- Data Warehouse
-- Data Modeling
-- OLTP & OLAP
-
-### Data Analysis
-
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-
-### AI & Machine Learning
-
-- Machine Learning
-- LLM
-- RAG
-- Text-to-SQL
-- Time Series
-- Anomaly Detection
-
-### Backend Development
-
-- Java
-- Spring Boot
-- REST APIs
-- Microservices
-
-### Tools
-
-- Git
-- Docker
-- Maven
-- Linux
-
----
-
-## 🎓 Education & Training
-
-### Data & AI Engineering Academy
-
-Focus on:
-
-- Python
-- SQL
-- PostgreSQL
-- ETL
-- Data Warehouse
-- Machine Learning
-- LLM
-- RAG
-- Text-to-SQL
-- Time Series
-- Anomaly Detection
-- Computer Vision Fundamentals
-- GIS & GeoAI Fundamentals
-
----
-
-## 📫 Contact
-
-- LinkedIn: www.linkedin.com/in/giovanni-iadelise
-- Email: iadelisegiovanni2000@gmail.com
-
----
-
-⭐ Always learning. Always building.
+###
